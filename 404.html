@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>הדף לא נמצא | NZ-WEB</title>
+  <meta name="description" content="הדף שחיפשתם לא נמצא. חזרו לדף הבית של NZ-WEB — בניית דפי נחיתה ואתרי תדמית." />
+  <meta name="robots" content="noindex,follow" />
+  <meta name="theme-color" content="#060912" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800;900&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root{--cyan:#5fd9ff;--grad:linear-gradient(120deg,#5fd9ff,#a98bff 55%,#ff8fc7);
+      --grad-green:linear-gradient(135deg,#28e98a,#03b46a)}
+    *{box-sizing:border-box}
+    body{margin:0;direction:rtl;font-family:"Heebo",Arial,sans-serif;background:#060912;color:#f4f8ff;
+      min-height:100vh;display:grid;place-items:center;text-align:center;
+      -webkit-font-smoothing:antialiased;padding:30px}
+    body::before{content:"";position:fixed;inset:0;z-index:-1;
+      background:radial-gradient(700px 500px at 15% 0,rgba(95,217,255,.2),transparent 60%),
+      radial-gradient(700px 500px at 100% 100%,rgba(169,139,255,.2),transparent 60%),
+      linear-gradient(160deg,#05080f,#0a1124 55%,#080b16)}
+    .logo{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;margin:0 auto 26px;
+      background:var(--grad);box-shadow:0 14px 34px -8px rgba(95,217,255,.55)}
+    .logo svg{width:32px;height:32px}
+    .code{font-family:"Outfit",sans-serif;font-weight:900;font-size:clamp(82px,20vw,150px);line-height:1;
+      background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-4px}
+    h1{font-family:"Outfit",sans-serif;font-weight:800;font-size:clamp(24px,5vw,34px);margin:8px 0 10px;letter-spacing:-1px}
+    p{color:#9aabc4;font-size:16px;margin:0 auto 30px;max-width:420px;line-height:1.7}
+    .btn{display:inline-flex;align-items:center;gap:9px;border:0;border-radius:999px;padding:16px 30px;
+      font-family:"Heebo",sans-serif;font-weight:800;font-size:16px;background:var(--grad-green);color:#03140b;
+      box-shadow:0 16px 40px -10px rgba(31,224,126,.5);transition:transform .3s}
+    .btn:hover{transform:translateY(-3px)}
+    a{text-decoration:none}
+  </style>
+</head>
+<body>
+  <main>
+    <span class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M13.4 2.2L4.6 13.4h5.4l-1.1 8.4 9-11.6h-5.3l.8-8.4z" fill="#070b16"/></svg></span>
+    <div class="code">404</div>
+    <h1>הדף לא נמצא</h1>
+    <p>נראה שהקישור שגוי או שהדף הוסר. בואו נחזיר אתכם למסלול.</p>
+    <a class="btn" href="/">חזרה לדף הבית</a>
+  </main>
+</body>
+</html>
