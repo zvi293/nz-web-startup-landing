@@ -1,5 +1,25 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+Disallow: /index.original.backup.html
+
+# מנועי AI — מותר לסרוק ולצטט
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
 
 Sitemap: https://nz-web-startup-landing.netlify.app/sitemap.xml
